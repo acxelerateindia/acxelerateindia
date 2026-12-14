@@ -1,7 +1,7 @@
 
 <p align="center">
   <img src="./AcxelerateIndia.png"
-       width="1000px"
+       width="100%"
        alt="Acxelerate India GitHub Banner">
 </p>
 
