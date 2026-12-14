@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="./Xoxelerate India_ Beyond Boundaries.png"
+  <img src="./AcxelerateIndia.png"
        width="100%"
        alt="Acxelerate India GitHub Banner">
 </p>
